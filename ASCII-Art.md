@@ -1,5 +1,3 @@
-# **ASCII Art**
-
 This function is used to convert an Image to an ASCII Art form that is stored in a text file. <br>
 If the image that you want to convert is stored in the same directory where the python file is stored you can just pass the name of the file.
 If it is in another directory then you need to give the full Path to the file. <br>
