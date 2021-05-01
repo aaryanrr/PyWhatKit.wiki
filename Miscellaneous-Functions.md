@@ -15,3 +15,8 @@ Example: `pywhatkit.playontyt("Python")`
 
 This function is used to search google for a specific topic and then open's a new browser to the search result page. 
 
+**Function:** `showHistory() -> None`
+
+This function shows the history of all the messages that have been sent using this library.
+
+
