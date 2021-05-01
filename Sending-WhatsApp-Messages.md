@@ -14,3 +14,7 @@ For example `https://chat.whatsapp.com/AB123CDEFGHijklmn`, here `AB123CDEFGHijkl
 Example: `pywhatkit.sendwhatmsg_to_group("AB123CDEFGHijklmn", "hello", 12, 12, 30)`
 
 The `print_wait_time` parameter is used to show the wait time after which the message will be sent.
+
+**Function:** `check_window() -> None`
+
+This function is used to Maximise the browser Window so that the messages can be sent.
